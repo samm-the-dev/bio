@@ -3,6 +3,20 @@ import type { LetterboxdEntry } from '@/lib/queries';
 
 export const letterboxdEntries: LetterboxdEntry[] = [
   {
+    title: 'The Greatest Showman, 2017 - ★★★★½',
+    link: 'https://letterboxd.com/samm_loves_film/film/the-greatest-showman/',
+    publishedAt: '2026-11-02T01:17:15.000Z',
+    filmTitle: 'The Greatest Showman',
+    filmYear: '2017',
+    rating: '4.5',
+    isRewatch: false,
+    isLiked: true,
+    posterUrl:
+      'https://a.ltrbxd.com/resized/film-poster/2/4/3/0/6/3/243063-the-greatest-showman-0-600-0-900-crop.jpg?v=f548460c56',
+    reviewHtml:
+      '<p>P.T. Barnum seeing Rebecca Ferguson for the first time:<br>&quot;I am absolutely going to cheat on my wife.&quot;</p><p>Later: <br>🎩<br>🏃💨<br>&quot;I SHOULDN&#039;T HAVE CHEATED ON MY WIFE!&quot;</p>',
+  },
+  {
     title: 'Scary Movie, 1991 - ★★½',
     link: 'https://letterboxd.com/samm_loves_film/film/scary-movie/',
     publishedAt: '2026-10-27T01:43:02.000Z',
@@ -664,18 +678,5 @@ export const letterboxdEntries: LetterboxdEntry[] = [
       'https://a.ltrbxd.com/resized/film-poster/1/2/5/2/9/2/9/1252929-marama-0-600-0-900-crop.jpg?v=85a46f61e3',
     reviewHtml:
       '<p><em>This review may contain spoilers.</em></p> <p>I admire the intent but I mostly found this very boring.</p><blockquote><p>I might have a small collection of human heads but at least I&#039;m not GAY.</p></blockquote><p>- Daddy Warbucks (or whatever his name was)</p>',
-  },
-  {
-    title: 'Hot Fuzz, 2007 - ★★★★★',
-    link: 'https://letterboxd.com/samm_loves_film/film/hot-fuzz/1/',
-    publishedAt: '2026-04-30T16:43:21.000Z',
-    filmTitle: 'Hot Fuzz',
-    filmYear: '2007',
-    rating: '5.0',
-    isRewatch: true,
-    isLiked: true,
-    posterUrl:
-      'https://a.ltrbxd.com/resized/sm/upload/xe/2y/e6/gy/4XLSKzQcE4lIgJgd71Y8UhAhxqQ-0-600-0-900-crop.jpg?v=45bc32b708',
-    reviewHtml: '<p>This is a perfect movie.</p>',
   },
 ];
