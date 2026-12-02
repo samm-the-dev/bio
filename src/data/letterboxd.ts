@@ -3,6 +3,34 @@ import type { LetterboxdEntry } from '@/lib/queries';
 
 export const letterboxdEntries: LetterboxdEntry[] = [
   {
+    title: 'Eternals, 2021 - ★★★½',
+    link: 'https://letterboxd.com/samm_loves_film/film/eternals/',
+    publishedAt: '2026-12-01T20:36:06.000Z',
+    filmTitle: 'Eternals',
+    filmYear: '2021',
+    rating: '3.5',
+    isRewatch: false,
+    isLiked: true,
+    posterUrl:
+      'https://a.ltrbxd.com/resized/film-poster/4/5/4/0/1/6/454016-eternals-0-600-0-900-crop.jpg?v=2578d04fd8',
+    reviewHtml:
+      '<p>I liked this a lot more this time around.</p><p>It&#039;s a little overstuffed, and the antagonist themes are thin, but it&#039;s genuinely funny, has real intimacy, and the characters feel grounded and unique. I still think a series would&#039;ve been better—giving it a little more breathing room.</p><p>Absolutely wild that the almost literally earth shattering events towards the end haven&#039;t had much of an impact in the later MCU.</p>',
+  },
+  {
+    title: 'Street Fighter, 2026 - ★★★½',
+    link: 'https://letterboxd.com/samm_loves_film/film/street-fighter-2026/',
+    publishedAt: '2026-12-01T13:48:14.000Z',
+    filmTitle: 'Street Fighter',
+    filmYear: '2026',
+    rating: '3.5',
+    isRewatch: false,
+    isLiked: true,
+    posterUrl:
+      'https://a.ltrbxd.com/resized/film-poster/1/0/4/0/2/9/0/1040290-street-fighter-2026-0-600-0-900-crop.jpg?v=5cc9002644',
+    reviewHtml:
+      '<p>This movie is chock full of absolute freaks and I love that. Especially Dastmalchian&#039;s M. Bison, honorable mention to Momoa&#039;s Blanka.</p><p>The pacing is kinda fucked and some of the jokes are bad, but still I wish I&#039;d caught this in theater. Fun time at the movies.</p>',
+  },
+  {
     title: 'The Greatest Showman, 2017 - ★★★★½',
     link: 'https://letterboxd.com/samm_loves_film/film/the-greatest-showman/',
     publishedAt: '2026-11-02T01:17:15.000Z',
@@ -650,33 +678,5 @@ export const letterboxdEntries: LetterboxdEntry[] = [
     posterUrl:
       'https://a.ltrbxd.com/resized/film-poster/7/1/7/5/3/9/717539-the-bluff-2026-0-600-0-900-crop.jpg?v=de73814bb0',
     reviewHtml: null,
-  },
-  {
-    title: 'One Spoon of Chocolate, 2025 - ★★½',
-    link: 'https://letterboxd.com/samm_loves_film/film/one-spoon-of-chocolate/',
-    publishedAt: '2026-05-02T04:24:43.000Z',
-    filmTitle: 'One Spoon of Chocolate',
-    filmYear: '2025',
-    rating: '2.5',
-    isRewatch: false,
-    isLiked: false,
-    posterUrl:
-      'https://a.ltrbxd.com/resized/film-poster/1/1/7/3/8/7/7/1173877-one-spoon-of-chocolate-0-600-0-900-crop.jpg?v=5192bfa03f',
-    reviewHtml:
-      '<p>this movie is fucked up and weird and indulgent and wildly paced, kinda fun in the third act, overall not very good</p><p>big year for blonde death cult leaders named Jimmy in cinema</p>',
-  },
-  {
-    title: 'Mārama, 2025 - ★★ (contains spoilers)',
-    link: 'https://letterboxd.com/samm_loves_film/film/marama/',
-    publishedAt: '2026-05-01T22:58:30.000Z',
-    filmTitle: 'Mārama',
-    filmYear: '2025',
-    rating: '2.0',
-    isRewatch: false,
-    isLiked: false,
-    posterUrl:
-      'https://a.ltrbxd.com/resized/film-poster/1/2/5/2/9/2/9/1252929-marama-0-600-0-900-crop.jpg?v=85a46f61e3',
-    reviewHtml:
-      '<p><em>This review may contain spoilers.</em></p> <p>I admire the intent but I mostly found this very boring.</p><blockquote><p>I might have a small collection of human heads but at least I&#039;m not GAY.</p></blockquote><p>- Daddy Warbucks (or whatever his name was)</p>',
   },
 ];
