@@ -3,13 +3,40 @@ import type { LetterboxdEntry } from '@/lib/queries';
 
 export const letterboxdEntries: LetterboxdEntry[] = [
   {
+    title: 'Thor: Love and Thunder, 2022 - ★★★★',
+    link: 'https://letterboxd.com/samm_loves_film/film/thor-love-and-thunder/',
+    publishedAt: '2026-12-04T19:30:04.000Z',
+    filmTitle: 'Thor: Love and Thunder',
+    filmYear: '2022',
+    rating: '4.0',
+    isRewatch: true,
+    isLiked: true,
+    posterUrl:
+      'https://a.ltrbxd.com/resized/film-poster/5/4/3/0/0/2/543002-thor-love-and-thunder-0-600-0-900-crop.jpg?v=bc6277fe76',
+    reviewHtml:
+      '<p>Better than I remember!</p><p>The comedy is a little overindulgent and the effects aren&#039;t great, but I caught more of Thor&#039;s emotional arc between all the noise and it worked for me.</p><p>Also Christian Bale chewed it up and that was fun.</p>',
+  },
+  {
+    title: 'Everything Everywhere All at Once, 2022 - ★★★★★',
+    link: 'https://letterboxd.com/samm_loves_film/film/everything-everywhere-all-at-once/1/',
+    publishedAt: '2026-12-04T19:19:56.000Z',
+    filmTitle: 'Everything Everywhere All at Once',
+    filmYear: '2022',
+    rating: '5.0',
+    isRewatch: true,
+    isLiked: true,
+    posterUrl:
+      'https://a.ltrbxd.com/resized/film-poster/4/7/4/4/7/4/474474-everything-everywhere-all-at-once-0-600-0-900-crop.jpg?v=281f1a041e',
+    reviewHtml: '<p>Gorgeously weird and weirdly gorgeous.</p>',
+  },
+  {
     title: 'Eternals, 2021 - ★★★½',
     link: 'https://letterboxd.com/samm_loves_film/film/eternals/',
     publishedAt: '2026-12-01T20:36:06.000Z',
     filmTitle: 'Eternals',
     filmYear: '2021',
     rating: '3.5',
-    isRewatch: false,
+    isRewatch: true,
     isLiked: true,
     posterUrl:
       'https://a.ltrbxd.com/resized/film-poster/4/5/4/0/1/6/454016-eternals-0-600-0-900-crop.jpg?v=2578d04fd8',
@@ -37,7 +64,7 @@ export const letterboxdEntries: LetterboxdEntry[] = [
     filmTitle: 'The Greatest Showman',
     filmYear: '2017',
     rating: '4.5',
-    isRewatch: false,
+    isRewatch: true,
     isLiked: true,
     posterUrl:
       'https://a.ltrbxd.com/resized/film-poster/2/4/3/0/6/3/243063-the-greatest-showman-0-600-0-900-crop.jpg?v=f548460c56',
@@ -651,32 +678,5 @@ export const letterboxdEntries: LetterboxdEntry[] = [
     posterUrl:
       'https://a.ltrbxd.com/resized/film-poster/5/1/7/1/2/51712-the-devil-wears-prada-0-600-0-900-crop.jpg?v=65a9cdb330',
     reviewHtml: '<p>oh no girl don&#039;t do that</p>',
-  },
-  {
-    title: 'Mortal Kombat II, 2026 - ★★★★½',
-    link: 'https://letterboxd.com/samm_loves_film/film/mortal-kombat-ii/',
-    publishedAt: '2026-05-12T05:28:47.000Z',
-    filmTitle: 'Mortal Kombat II',
-    filmYear: '2026',
-    rating: '4.5',
-    isRewatch: false,
-    isLiked: true,
-    posterUrl:
-      'https://a.ltrbxd.com/resized/film-poster/8/3/6/5/7/1/836571-mortal-kombat-ii-0-600-0-900-crop.jpg?v=6fea3b13de',
-    reviewHtml:
-      '<p>This is perfect popcorn cinema.</p><p>Kano is an absolute piece of shit but I love him all the same.</p><p>Karl Urban might be my favorite character actor.</p>',
-  },
-  {
-    title: 'The Bluff, 2026 - ★★★½',
-    link: 'https://letterboxd.com/samm_loves_film/film/the-bluff-2026/',
-    publishedAt: '2026-05-09T04:48:41.000Z',
-    filmTitle: 'The Bluff',
-    filmYear: '2026',
-    rating: '3.5',
-    isRewatch: false,
-    isLiked: true,
-    posterUrl:
-      'https://a.ltrbxd.com/resized/film-poster/7/1/7/5/3/9/717539-the-bluff-2026-0-600-0-900-crop.jpg?v=de73814bb0',
-    reviewHtml: null,
   },
 ];
