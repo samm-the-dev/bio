@@ -3,6 +3,33 @@ import type { LetterboxdEntry } from '@/lib/queries';
 
 export const letterboxdEntries: LetterboxdEntry[] = [
   {
+    title: 'Avengers: Doomsday, 2026 - ★★',
+    link: 'https://letterboxd.com/samm_loves_film/film/avengers-doomsday/',
+    publishedAt: '2026-12-18T07:27:26.000Z',
+    filmTitle: 'Avengers: Doomsday',
+    filmYear: '2026',
+    rating: '2.0',
+    isRewatch: false,
+    isLiked: false,
+    posterUrl:
+      'https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411',
+    reviewHtml:
+      '<p>A lot of little things here were fun and satisfying for me, but there&#039;s too much repeating of previous plot elements and undoing good things from previous movies.</p>',
+  },
+  {
+    title: 'Dune: Part Three, 2026 - ★★★½',
+    link: 'https://letterboxd.com/samm_loves_film/film/dune-part-three/',
+    publishedAt: '2026-12-18T07:22:38.000Z',
+    filmTitle: 'Dune: Part Three',
+    filmYear: '2026',
+    rating: '3.5',
+    isRewatch: false,
+    isLiked: true,
+    posterUrl:
+      'https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7',
+    reviewHtml: null,
+  },
+  {
     title: 'Thor: Love and Thunder, 2022 - ★★★★',
     link: 'https://letterboxd.com/samm_loves_film/film/thor-love-and-thunder/',
     publishedAt: '2026-12-04T19:30:04.000Z',
@@ -111,31 +138,5 @@ export const letterboxdEntries: LetterboxdEntry[] = [
       'https://a.ltrbxd.com/resized/film-poster/1/0/8/9/0/8/8/1089088-coyote-vs-acme-0-600-0-900-crop.jpg?v=735eb10cc7',
     reviewHtml:
       '<p>one must imagine Coyote brand loyal</p><p>funny seeing Disney and Amazon ads before this</p><p>they should&#039;ve kissed at the end</p>',
-  },
-  {
-    title: 'Hell or High Water, 2016 - ★★★★½',
-    link: 'https://letterboxd.com/samm_loves_film/film/hell-or-high-water/',
-    publishedAt: '2026-09-02T02:36:59.000Z',
-    filmTitle: 'Hell or High Water',
-    filmYear: '2016',
-    rating: '4.5',
-    isRewatch: true,
-    isLiked: true,
-    posterUrl:
-      'https://a.ltrbxd.com/resized/sm/upload/os/sk/tr/0a/6YOrNBdoXvT8aC5VPLkkN6t5z0V-0-600-0-900-crop.jpg?v=ae04fa804c',
-    reviewHtml: null,
-  },
-  {
-    title: 'Watchmen, 2009 - ★★★★',
-    link: 'https://letterboxd.com/samm_loves_film/film/watchmen/',
-    publishedAt: '2026-08-26T00:23:42.000Z',
-    filmTitle: 'Watchmen',
-    filmYear: '2009',
-    rating: '4.0',
-    isRewatch: true,
-    isLiked: true,
-    posterUrl:
-      'https://a.ltrbxd.com/resized/film-poster/4/4/0/7/0/44070-watchmen-0-600-0-900-crop.jpg?v=dccd60903f',
-    reviewHtml: null,
   },
 ];
